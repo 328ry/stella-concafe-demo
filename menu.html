@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MENU - STELLA | メニュー・料金</title>
+  <meta name="description" content="STELLAのメニューと料金システム。12星座カクテル、星型デコスイーツなど、見た目も味も楽しめるメニューをご用意。">
+  <meta property="og:title" content="MENU - STELLA | メニュー・料金">
+  <meta property="og:description" content="STELLAのメニューと料金システムをご紹介。">
+  <meta property="og:image" content="images/ogp.webp">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="images/ogp.webp">
+  <link rel="icon" href="images/favicon.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress-bar"></div>
+
+  <nav class="nav scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        STELLA
+      </a>
+      <div class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="cast.html">CAST</a>
+        <a href="menu.html" class="active">MENU</a>
+        <a href="news.html">NEWS</a>
+        <a href="contact.html">CONTACT</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="cast.html">CAST</a>
+    <a href="menu.html">MENU</a>
+    <a href="news.html">NEWS</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+
+  <div class="page-header">
+    <div class="page-header-bg" style="background-image: url('images/menu-drink.webp')"></div>
+    <div class="page-header-content">
+      <h1>MENU</h1>
+      <p>メニュー・料金</p>
+    </div>
+  </div>
+
+  <!-- System -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">System</span>
+        <span class="jp">料金システム</span>
+      </div>
+      <div class="card-grid fade-in">
+        <div class="card" style="text-align: center; padding: 40px 24px;">
+          <span class="card-tag tag-pink">BASIC</span>
+          <h3 style="font-size: 20px; margin: 16px 0 8px;">ベーシックプラン</h3>
+          <div class="stat-number">¥2,500</div>
+          <p style="font-size: 12px; color: var(--gray-400); margin-bottom: 16px;">60分 / 1ドリンク付き</p>
+          <p style="font-size: 14px; color: var(--gray-600);">初めての方におすすめ。ワンドリンク付きでSTELLAの雰囲気を体験できます。</p>
+        </div>
+        <div class="card" style="text-align: center; padding: 40px 24px; border: 2px solid var(--mauve);">
+          <span class="card-tag tag-purple">POPULAR</span>
+          <h3 style="font-size: 20px; margin: 16px 0 8px;">スタンダードプラン</h3>
+          <div class="stat-number">¥4,000</div>
+          <p style="font-size: 12px; color: var(--gray-400); margin-bottom: 16px;">90分 / 2ドリンク + フード1品</p>
+          <p style="font-size: 14px; color: var(--gray-600);">一番人気！ドリンクもフードも楽しめる充実プラン。チェキ1枚付き。</p>
+        </div>
+        <div class="card" style="text-align: center; padding: 40px 24px;">
+          <span class="card-tag tag-cyan">PREMIUM</span>
+          <h3 style="font-size: 20px; margin: 16px 0 8px;">プレミアムプラン</h3>
+          <div class="stat-number">¥7,000</div>
+          <p style="font-size: 12px; color: var(--gray-400); margin-bottom: 16px;">120分 / 飲み放題 + フード2品</p>
+          <p style="font-size: 14px; color: var(--gray-600);">とことん楽しみたい方に。飲み放題＆チェキ3枚付きのフルコース。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drink Menu -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">Drink</span>
+        <span class="jp">ドリンクメニュー</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;" class="fade-in">
+        <div>
+          <img src="images/menu-drink.webp" alt="ドリンクメニュー" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+        </div>
+        <div>
+          <div class="menu-grid" style="grid-template-columns: 1fr;">
+            <div class="menu-item">
+              <div class="menu-item-icon">&#9803;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">牡羊座のファイヤーカクテル</div>
+                <div class="menu-item-desc">情熱のレッド。スパイシーなジンジャー×ザクロ</div>
+              </div>
+              <div class="menu-item-price">¥900</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#9804;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">牡牛座のアースシェイク</div>
+                <div class="menu-item-desc">安定のグリーン。抹茶×バニラのクリーミーシェイク</div>
+              </div>
+              <div class="menu-item-price">¥850</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#9805;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">双子座のツインカラー</div>
+                <div class="menu-item-desc">二層のグラデーション。ピーチ×ブルーキュラソー</div>
+              </div>
+              <div class="menu-item-price">¥900</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#9806;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">蟹座のムーンライト</div>
+                <div class="menu-item-desc">やさしい白。カルピス×ヨーグルトのムーンドリンク</div>
+              </div>
+              <div class="menu-item-price">¥800</div>
+            </div>
+          </div>
+          <p style="text-align: center; margin-top: 16px; font-size: 13px; color: var(--gray-400);">...他8種類の星座カクテルをご用意</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food Menu -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">Food</span>
+        <span class="jp">フードメニュー</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;" class="fade-in">
+        <div>
+          <div class="menu-grid" style="grid-template-columns: 1fr;">
+            <div class="menu-item">
+              <div class="menu-item-icon">&#11088;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">星型ワッフルプレート</div>
+                <div class="menu-item-desc">星型ワッフル×季節のフルーツ×ホイップ</div>
+              </div>
+              <div class="menu-item-price">¥1,200</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#127856;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">銀河パフェ</div>
+                <div class="menu-item-desc">青紫グラデのゼリー×アイス×星型クッキー</div>
+              </div>
+              <div class="menu-item-price">¥1,400</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#127829;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">ステラピザ</div>
+                <div class="menu-item-desc">星型にカットしたマルゲリータ。チーズたっぷり</div>
+              </div>
+              <div class="menu-item-price">¥1,000</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#127846;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">推しカラーケーキ</div>
+                <div class="menu-item-desc">推しの色で作るオーダーメイドケーキ</div>
+              </div>
+              <div class="menu-item-price">¥1,600</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="images/menu-food.webp" alt="フードメニュー" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special -->
+  <section class="section section-mauve">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">Special</span>
+        <span class="jp">スペシャルメニュー</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;" class="fade-in">
+        <div>
+          <img src="images/menu-special.webp" alt="スペシャルメニュー" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+        </div>
+        <div>
+          <div class="menu-grid" style="grid-template-columns: 1fr;">
+            <div class="menu-item">
+              <div class="menu-item-icon">&#127874;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">バースデープレート</div>
+                <div class="menu-item-desc">花火付き特製プレート + キャストからのメッセージカード</div>
+              </div>
+              <div class="menu-item-price">¥3,000</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#128248;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">チェキ撮影</div>
+                <div class="menu-item-desc">推しキャストと2ショット。デコレーション付き</div>
+              </div>
+              <div class="menu-item-price">¥500〜</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-icon">&#127908;</div>
+              <div class="menu-item-info">
+                <div class="menu-item-name">リクエストソング</div>
+                <div class="menu-item-desc">推しキャストにリクエスト曲を歌ってもらえる</div>
+              </div>
+              <div class="menu-item-price">¥1,000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="fade-in">TASTE THE STARS</h2>
+      <p class="fade-in">星をテーマにしたメニューを、ぜひ体験してください</p>
+      <a href="contact.html" class="cta-btn fade-in">ご予約・お問い合わせ</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#9B6B8E"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            STELLA
+          </div>
+          <p class="footer-desc">星をコンセプトにしたコンセプトカフェ。<br>あなただけの特別な星に出逢える場所。</p>
+          <div class="footer-social">
+            <a href="#" aria-label="X (Twitter)">𝕏</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="LINE">L</a>
+          </div>
+        </div>
+        <div>
+          <h4>MENU</h4>
+          <div class="footer-links">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="cast.html">CAST</a>
+            <a href="menu.html">MENU</a>
+            <a href="news.html">NEWS</a>
+            <a href="contact.html">CONTACT</a>
+          </div>
+        </div>
+        <div>
+          <h4>INFO</h4>
+          <div class="footer-links">
+            <a href="#">〒○○○-○○○○ 東京都○○区○○ 1-2-3 ○○ビル 3F</a>
+            <a href="#">TEL: XXX-XXXX-XXXX</a>
+            <a href="#">営業時間: 18:00〜24:00</a>
+            <a href="#">定休日: 月曜日</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 STELLA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+</body>
+</html>
